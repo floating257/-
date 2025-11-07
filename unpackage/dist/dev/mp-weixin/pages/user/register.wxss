@@ -1,0 +1,97 @@
+.container.data-v-f11a6d84 {
+  padding: 0;
+  background-color: #f5f7f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.register-section.data-v-f11a6d84 {
+  padding: 60rpx 50rpx;
+}
+.register-section .logo.data-v-f11a6d84 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 60rpx;
+}
+.register-section .logo image.data-v-f11a6d84 {
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: 24rpx;
+  box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.1);
+}
+.register-section .logo .app-name.data-v-f11a6d84 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #42b983;
+  margin-top: 20rpx;
+}
+.register-section .welcome-text.data-v-f11a6d84 {
+  margin-bottom: 60rpx;
+  padding: 0 20rpx;
+}
+.register-section .welcome-text .title.data-v-f11a6d84 {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 16rpx;
+  display: block;
+}
+.register-section .welcome-text .subtitle.data-v-f11a6d84 {
+  font-size: 28rpx;
+  color: #999;
+}
+.register-section .form-box.data-v-f11a6d84 {
+  background-color: #fff;
+  border-radius: 24rpx;
+  padding: 40rpx;
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.05);
+}
+.register-section .form-box .form-item.data-v-f11a6d84 {
+  height: 100rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+.register-section .form-box .form-item .iconfont.data-v-f11a6d84 {
+  font-size: 40rpx;
+  color: #42b983;
+  margin-right: 20rpx;
+}
+.register-section .form-box .form-item input.data-v-f11a6d84 {
+  flex: 1;
+  height: 100%;
+  font-size: 28rpx;
+}
+.register-section .form-box .register-btn.data-v-f11a6d84 {
+  height: 90rpx;
+  background: linear-gradient(135deg, #5ccea0, #42b983);
+  color: #fff;
+  border-radius: 45rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32rpx;
+  margin-top: 60rpx;
+  box-shadow: 0 8rpx 16rpx rgba(66, 185, 131, 0.2);
+  transition: all 0.3s;
+}
+.register-section .form-box .register-btn.data-v-f11a6d84:active {
+  -webkit-transform: translateY(3rpx);
+          transform: translateY(3rpx);
+  box-shadow: 0 4rpx 8rpx rgba(66, 185, 131, 0.2);
+}
+.register-section .form-box .login-link.data-v-f11a6d84 {
+  display: flex;
+  justify-content: center;
+  margin-top: 40rpx;
+  font-size: 28rpx;
+  color: #999;
+}
+.register-section .form-box .login-link .link.data-v-f11a6d84 {
+  color: #42b983;
+  margin-left: 10rpx;
+}
+

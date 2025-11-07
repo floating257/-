@@ -1,0 +1,1 @@
+<view><router-view vue-id="c31923fa-1" bind:__l="__l"></router-view><service-chat vue-id="c31923fa-2" bind:__l="__l"></service-chat></view>

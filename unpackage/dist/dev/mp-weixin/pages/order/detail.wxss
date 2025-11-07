@@ -1,0 +1,185 @@
+@charset "UTF-8";
+.container.data-v-57d42baa {
+  padding: 0;
+  padding-bottom: 100rpx;
+}
+/* 订单状态 */
+.status-section.data-v-57d42baa {
+  background-color: #fa436a;
+  padding: 40rpx 30rpx;
+  color: #fff;
+}
+.status-section.status-paid.data-v-57d42baa {
+  background-color: #27ba9b;
+}
+.status-section .status-box .status-text.data-v-57d42baa {
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+  display: block;
+}
+.status-section .status-box .status-desc.data-v-57d42baa {
+  font-size: 26rpx;
+  opacity: 0.8;
+}
+/* 收货地址 */
+.address-section.data-v-57d42baa {
+  background-color: #fff;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.address-section .address-info .info-row.data-v-57d42baa {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10rpx;
+}
+.address-section .address-info .info-row .name.data-v-57d42baa {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333;
+  margin-right: 20rpx;
+}
+.address-section .address-info .info-row .phone.data-v-57d42baa {
+  font-size: 28rpx;
+  color: #666;
+}
+.address-section .address-info .address.data-v-57d42baa {
+  font-size: 28rpx;
+  color: #666;
+  line-height: 1.5;
+}
+/* 商品列表 */
+.product-section.data-v-57d42baa {
+  background-color: #fff;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.product-section .product-item.data-v-57d42baa {
+  display: flex;
+  margin-bottom: 30rpx;
+}
+.product-section .product-item.data-v-57d42baa:last-child {
+  margin-bottom: 0;
+}
+.product-section .product-item image.data-v-57d42baa {
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: 10rpx;
+  margin-right: 20rpx;
+}
+.product-section .product-item .product-info.data-v-57d42baa {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.product-section .product-item .product-info .product-name.data-v-57d42baa {
+  font-size: 28rpx;
+  color: #333;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.product-section .product-item .product-info .product-price-box.data-v-57d42baa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.product-section .product-item .product-info .product-price-box .product-price.data-v-57d42baa {
+  font-size: 30rpx;
+  color: #fa436a;
+}
+.product-section .product-item .product-info .product-price-box .product-quantity.data-v-57d42baa {
+  font-size: 26rpx;
+  color: #999;
+}
+/* 订单信息 */
+.order-info-section.data-v-57d42baa {
+  background-color: #fff;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+}
+.order-info-section .info-item.data-v-57d42baa {
+  display: flex;
+  margin-bottom: 20rpx;
+}
+.order-info-section .info-item.data-v-57d42baa:last-child {
+  margin-bottom: 0;
+}
+.order-info-section .info-item .label.data-v-57d42baa {
+  width: 160rpx;
+  font-size: 26rpx;
+  color: #999;
+}
+.order-info-section .info-item .value.data-v-57d42baa {
+  flex: 1;
+  font-size: 26rpx;
+  color: #333;
+}
+/* 订单金额 */
+.amount-section.data-v-57d42baa {
+  background-color: #fff;
+  padding: 30rpx;
+}
+.amount-section .amount-item.data-v-57d42baa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+.amount-section .amount-item.data-v-57d42baa:last-child {
+  margin-bottom: 0;
+}
+.amount-section .amount-item.total.data-v-57d42baa {
+  border-top: 1rpx solid #f5f5f5;
+  padding-top: 20rpx;
+}
+.amount-section .amount-item.total .label.data-v-57d42baa, .amount-section .amount-item.total .value.data-v-57d42baa {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #fa436a;
+}
+.amount-section .amount-item .label.data-v-57d42baa {
+  font-size: 26rpx;
+  color: #666;
+}
+.amount-section .amount-item .value.data-v-57d42baa {
+  font-size: 26rpx;
+  color: #333;
+}
+/* 底部操作栏 */
+.footer.data-v-57d42baa {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100rpx;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 30rpx;
+  box-sizing: border-box;
+  box-shadow: 0 -1px 5px rgba(0, 0, 0, 0.1);
+}
+.footer .btn.data-v-57d42baa {
+  height: 70rpx;
+  padding: 0 40rpx;
+  border-radius: 35rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28rpx;
+  margin-left: 20rpx;
+}
+.footer .btn-default.data-v-57d42baa {
+  background-color: #fff;
+  color: #666;
+  border: 1rpx solid #ddd;
+}
+.footer .btn-primary.data-v-57d42baa {
+  background-color: #fa436a;
+  color: #fff;
+}
+
